@@ -1,0 +1,74 @@
+{
+  "run_name": "fever_history_seed42_lr5e-6_bs64_t4",
+  "cfg": {
+    "dataset": "mteb/fever",
+    "mteb_task": "FEVER",
+    "mode": "DOING_HISTORY",
+    "layers": [
+      ".0.model.encoder.layer.5.intermediate.dense",
+      ".0.model.encoder.layer.5.output.dense"
+    ],
+    "seed": 42,
+    "lr": 5e-06,
+    "batch": 64,
+    "max_epochs": 50,
+    "sched_epochs": 50,
+    "warmup_ratio": 0.1,
+    "dev_corpus_size": 200000,
+    "dev_hard_per_query": 20,
+    "dev_corpus_seed": 42
+  },
+  "git_commit": "b2546a785a8f36fee6049e912534b522b138d146",
+  "device": "Tesla T4",
+  "restructure_epochs": [
+    3
+  ],
+  "best": {
+    "epoch": 2,
+    "dev_ndcg_at_10": 0.5413418372664387,
+    "test_ndcg_at_10": null,
+    "path": "/home/ubuntu/Practicum-PAI/fever_history_seed42_lr5e-6_bs64_t4/best_model.pt"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "dev_ndcg_at_10": 0.5438701395200489,
+      "train_loss": 0.31810526523085303,
+      "lr": 1.0000000000000002e-06,
+      "restructured": false,
+      "pai_saved_best": true,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 2,
+      "dev_ndcg_at_10": 0.5413418372664387,
+      "train_loss": 0.223369180040955,
+      "lr": 2.0000000000000003e-06,
+      "restructured": false,
+      "pai_saved_best": true,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 3,
+      "dev_ndcg_at_10": 0.5166595937289372,
+      "train_loss": 0.1829543986035957,
+      "lr": 3e-06,
+      "restructured": true,
+      "pai_saved_best": false,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 4,
+      "dev_ndcg_at_10": 0.4953088825347044,
+      "train_loss": 0.17682925723935775,
+      "lr": 4.000000000000001e-06,
+      "restructured": false,
+      "pai_saved_best": false,
+      "dendrites": 1,
+      "dendrite_try": 0
+    }
+  ]
+}

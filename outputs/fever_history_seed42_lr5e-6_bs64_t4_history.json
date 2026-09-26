@@ -1,0 +1,50 @@
+[
+  {
+    "epoch": 1,
+    "lr": 1.0000000000000002e-06,
+    "train_loss": 0.31810526523085303,
+    "params": 23894784,
+    "restructured": false,
+    "model_replaced": false,
+    "ndcg_dev": 0.5438701395200489,
+    "pai_saved_best": true,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 2,
+    "lr": 2.0000000000000003e-06,
+    "train_loss": 0.223369180040955,
+    "params": 23894784,
+    "restructured": false,
+    "model_replaced": false,
+    "ndcg_dev": 0.5413418372664387,
+    "pai_saved_best": true,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 3,
+    "lr": 3e-06,
+    "train_loss": 0.1829543986035957,
+    "params": 23894784,
+    "restructured": true,
+    "model_replaced": false,
+    "ndcg_dev": 0.5166595937289372,
+    "pai_saved_best": false,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 4,
+    "lr": 4.000000000000001e-06,
+    "train_loss": 0.17682925723935775,
+    "params": 25078272,
+    "restructured": false,
+    "model_replaced": false,
+    "ndcg_dev": 0.4953088825347044,
+    "pai_saved_best": false,
+    "dendrites": 1,
+    "dendrite_try": 0
+  }
+]

@@ -85,7 +85,7 @@ RUN_NAME = "t4_on_all6"
 
 Nothing downstream may hardcode a value that lives in `CFG`.
 
-**Every run dumps `outputs/{RUN_NAME}.json`** containing, per epoch: dev nDCG@10, test nDCG@10, train loss, lr, and which epoch each restructure happened on. Plus the full `CFG` and the git commit hash. A result without its config and commit recorded is not a result.
+**Every run dumps `outputs/{RUN_NAME}.json`** containing, per epoch: dev nDCG@10, train loss, lr, and which epoch each restructure happened on. Plus the full `CFG`, the git commit hash, and PAI's best epoch with its **test nDCG@10, measured once after training on PAI's `best_model.pt`** (a full FEVER test pass is ~1.5 h on the T4, too slow per epoch; model selection uses dev only). A result without its config and commit recorded is not a result.
 
 **Commit before every run**, with a message naming the configuration — `"all-6-layer MLP dendrites, lr 5e-6, seed 42"` beats `"update notebook"`. This is how we reconstruct which number came from which code.
 

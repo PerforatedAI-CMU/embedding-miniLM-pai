@@ -1,0 +1,82 @@
+{
+  "run_name": "fever_noswitch_seed42_lr1e-6_bs64_t4_diag",
+  "cfg": {
+    "dataset": "mteb/fever",
+    "mteb_task": "FEVER",
+    "mode": "DOING_NO_SWITCH",
+    "layers": [
+      ".0.model.encoder.layer.5.intermediate.dense",
+      ".0.model.encoder.layer.5.output.dense"
+    ],
+    "seed": 42,
+    "lr": 1e-06,
+    "batch": 64,
+    "max_epochs": 5,
+    "sched_epochs": 50,
+    "warmup_ratio": 0.1,
+    "dev_corpus_size": 200000,
+    "dev_hard_per_query": 20,
+    "dev_corpus_seed": 42
+  },
+  "git_commit": "0d0e89e9932323bcb7319762c1702f7879173ceb",
+  "device": "Tesla T4",
+  "restructure_epochs": [],
+  "best": {
+    "epoch": 2,
+    "dev_ndcg_at_10": 0.548457494394137,
+    "test_ndcg_at_10": 0.54209,
+    "path": "/home/ubuntu/Practicum-PAI/fever_noswitch_seed42_lr1e-6_bs64_t4_diag/best_model.pt"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "dev_ndcg_at_10": 0.5420469726871575,
+      "train_loss": 0.3655550392579553,
+      "lr": 2e-07,
+      "restructured": false,
+      "pai_saved_best": true,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 2,
+      "dev_ndcg_at_10": 0.548457494394137,
+      "train_loss": 0.28191906809670614,
+      "lr": 4e-07,
+      "restructured": false,
+      "pai_saved_best": true,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 3,
+      "dev_ndcg_at_10": 0.5428518716066317,
+      "train_loss": 0.24857940003139664,
+      "lr": 6e-07,
+      "restructured": false,
+      "pai_saved_best": false,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 4,
+      "dev_ndcg_at_10": 0.5345381935172799,
+      "train_loss": 0.22059503889096121,
+      "lr": 8e-07,
+      "restructured": false,
+      "pai_saved_best": false,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 5,
+      "dev_ndcg_at_10": 0.5311309059820837,
+      "train_loss": 0.1987144809839413,
+      "lr": 1e-06,
+      "restructured": false,
+      "pai_saved_best": false,
+      "dendrites": 0,
+      "dendrite_try": 0
+    }
+  ]
+}

@@ -95,6 +95,7 @@ pandas==3.0.6
 papermill==2.7.0
 parso==0.8.7
 perforatedai==3.2.9
+perforatedbp==3.2.8
 pexpect==4.9.0
 pillow==12.3.0
 platformdirs==4.11.11

@@ -1,0 +1,404 @@
+Input Notebook:  embedding_model_PAI_finetuning_dendrite_ipynb.ipynb
+Output Notebook: runs/fever_noswitch_seed42_lr1e-6_bs64_t4_stepfeed.ipynb
+Working directory: /home/ubuntu/Practicum-PAI
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Building dendrites without Perforated Backpropagation
+
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+0.model.encoder.layer.5.attention.self.query
+0.model.encoder.layer.5.attention.self.key
+0.model.encoder.layer.5.attention.self.value
+0.model.encoder.layer.5.attention.output.dense
+0.model.encoder.layer.5.intermediate.dense
+0.model.encoder.layer.5.output.dense
+
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+kept 13,558 of 5,416,568 passages
+
+140085 6666
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+
+------------------------------------------------------------------
+The following params are not wrapped.
+------------------------------------------------------------------
+.0.model.embeddings.word_embeddings.main_module.weight
+.0.model.embeddings.position_embeddings.main_module.weight
+.0.model.embeddings.token_type_embeddings.main_module.weight
+.0.model.embeddings.LayerNorm.main_module.weight
+.0.model.embeddings.LayerNorm.main_module.bias
+.0.model.encoder.layer.0.attention.self.query.main_module.weight
+.0.model.encoder.layer.0.attention.self.query.main_module.bias
+.0.model.encoder.layer.0.attention.self.key.main_module.weight
+.0.model.encoder.layer.0.attention.self.key.main_module.bias
+.0.model.encoder.layer.0.attention.self.value.main_module.weight
+.0.model.encoder.layer.0.attention.self.value.main_module.bias
+.0.model.encoder.layer.0.attention.output.dense.main_module.weight
+.0.model.encoder.layer.0.attention.output.dense.main_module.bias
+.0.model.encoder.layer.0.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.0.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.0.intermediate.dense.main_module.weight
+.0.model.encoder.layer.0.intermediate.dense.main_module.bias
+.0.model.encoder.layer.0.output.dense.main_module.weight
+.0.model.encoder.layer.0.output.dense.main_module.bias
+.0.model.encoder.layer.0.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.0.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.1.attention.self.query.main_module.weight
+.0.model.encoder.layer.1.attention.self.query.main_module.bias
+.0.model.encoder.layer.1.attention.self.key.main_module.weight
+.0.model.encoder.layer.1.attention.self.key.main_module.bias
+.0.model.encoder.layer.1.attention.self.value.main_module.weight
+.0.model.encoder.layer.1.attention.self.value.main_module.bias
+.0.model.encoder.layer.1.attention.output.dense.main_module.weight
+.0.model.encoder.layer.1.attention.output.dense.main_module.bias
+.0.model.encoder.layer.1.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.1.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.1.intermediate.dense.main_module.weight
+.0.model.encoder.layer.1.intermediate.dense.main_module.bias
+.0.model.encoder.layer.1.output.dense.main_module.weight
+.0.model.encoder.layer.1.output.dense.main_module.bias
+.0.model.encoder.layer.1.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.1.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.2.attention.self.query.main_module.weight
+.0.model.encoder.layer.2.attention.self.query.main_module.bias
+.0.model.encoder.layer.2.attention.self.key.main_module.weight
+.0.model.encoder.layer.2.attention.self.key.main_module.bias
+.0.model.encoder.layer.2.attention.self.value.main_module.weight
+.0.model.encoder.layer.2.attention.self.value.main_module.bias
+.0.model.encoder.layer.2.attention.output.dense.main_module.weight
+.0.model.encoder.layer.2.attention.output.dense.main_module.bias
+.0.model.encoder.layer.2.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.2.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.2.intermediate.dense.main_module.weight
+.0.model.encoder.layer.2.intermediate.dense.main_module.bias
+.0.model.encoder.layer.2.output.dense.main_module.weight
+.0.model.encoder.layer.2.output.dense.main_module.bias
+.0.model.encoder.layer.2.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.2.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.3.attention.self.query.main_module.weight
+.0.model.encoder.layer.3.attention.self.query.main_module.bias
+.0.model.encoder.layer.3.attention.self.key.main_module.weight
+.0.model.encoder.layer.3.attention.self.key.main_module.bias
+.0.model.encoder.layer.3.attention.self.value.main_module.weight
+.0.model.encoder.layer.3.attention.self.value.main_module.bias
+.0.model.encoder.layer.3.attention.output.dense.main_module.weight
+.0.model.encoder.layer.3.attention.output.dense.main_module.bias
+.0.model.encoder.layer.3.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.3.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.3.intermediate.dense.main_module.weight
+.0.model.encoder.layer.3.intermediate.dense.main_module.bias
+.0.model.encoder.layer.3.output.dense.main_module.weight
+.0.model.encoder.layer.3.output.dense.main_module.bias
+.0.model.encoder.layer.3.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.3.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.4.attention.self.query.main_module.weight
+.0.model.encoder.layer.4.attention.self.query.main_module.bias
+.0.model.encoder.layer.4.attention.self.key.main_module.weight
+.0.model.encoder.layer.4.attention.self.key.main_module.bias
+.0.model.encoder.layer.4.attention.self.value.main_module.weight
+.0.model.encoder.layer.4.attention.self.value.main_module.bias
+.0.model.encoder.layer.4.attention.output.dense.main_module.weight
+.0.model.encoder.layer.4.attention.output.dense.main_module.bias
+.0.model.encoder.layer.4.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.4.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.4.intermediate.dense.main_module.weight
+.0.model.encoder.layer.4.intermediate.dense.main_module.bias
+.0.model.encoder.layer.4.output.dense.main_module.weight
+.0.model.encoder.layer.4.output.dense.main_module.bias
+.0.model.encoder.layer.4.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.4.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.5.attention.self.query.main_module.weight
+.0.model.encoder.layer.5.attention.self.query.main_module.bias
+.0.model.encoder.layer.5.attention.self.key.main_module.weight
+.0.model.encoder.layer.5.attention.self.key.main_module.bias
+.0.model.encoder.layer.5.attention.self.value.main_module.weight
+.0.model.encoder.layer.5.attention.self.value.main_module.bias
+.0.model.encoder.layer.5.attention.output.dense.main_module.weight
+.0.model.encoder.layer.5.attention.output.dense.main_module.bias
+.0.model.encoder.layer.5.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.5.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.5.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.5.output.LayerNorm.main_module.bias
+.0.model.pooler.dense.main_module.weight
+.0.model.pooler.dense.main_module.bias
+
+------------------------------------------------------------------
+The following params are not tracked or wrapped.
+------------------------------------------------------------------
+
+------------------------------------------------------------------
+Modules that are not wrapped will not have Dendrites to optimize them
+Modules modules that are not tracked can cause errors and is NOT recommended
+Any modules in the second list should be added to module_names_to_track
+Set GPA.pc.set_unwrapped_modules_confirmed(True) to skip this next time
+Inspect your network and see what the module types of these values are to add them to PGB.module_names_to_perforate
+Running Dendrite Experiment
+[PAI Config] Saved 75 variables → /home/ubuntu/Practicum-PAI/fever_noswitch_seed42_lr1e-6_bs64_t4_stepfeed/fever_noswitch_seed42_lr1e-6_bs64_t4_stepfeed_config.json
+
+/tmp/ipykernel_71313/3021203352.py:28: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  model = UPA.perforate_model(model, save_name=SAVE_NAME,
+
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+improvement_threshold 0.0025
+improvement_threshold_raw 1e-05
+history_lookback 1
+initial_history_after_switches 0
+max_dendrite_tries 2
+max_dendrites 100
+candidate_weight_initialization_multiplier 0.01
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+steps per epoch: 2188   total: 109400
+
+/tmp/ipykernel_71313/1825953491.py:3: DeprecationWarning: Importing from 'sentence_transformers.losses' is deprecated and will be removed in a future version. Please use 'sentence_transformers.sentence_transformer.losses' instead.
+  from sentence_transformers import losses
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+dev corpus: 200,000 passages from dev_corpus/fever_n200000_hard20_seed42.json
+{'dataset': 'mteb/fever', 'dev_corpus_size': 200000, 'dev_hard_per_query': 20, 'dev_corpus_seed': 42, 'mined_with': 'sentence-transformers/all-MiniLM-L6-v2 (original weights)', 'device': 'Tesla T4', 'n_positives': 1460, 'n_hard': 56804, 'n_random': 141736, 'n_total': 200000, 'zero_shot_full_corpus_dev_ndcg10': 0.5203011769912389, 'zero_shot_subset_dev_ndcg10': 0.5203011769912389}
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Hashing dataset values (num_proc=3):   0%|          | 0/140085 [00:00<?, ? examples/s]
+epoch 1:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 1 step 547  devNDCG 0.52859
+Adding validation score 0.52859159
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 0, last improved epoch 0, total epochs 0, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.0000, current_best=0.0000
+Returning False - doing no switch mode
+
+  dev eval  epoch 1 step 1094  devNDCG 0.53846
+Adding validation score 0.53845651
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 1, last improved epoch 1, total epochs 1, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5385, current_best=0.5385
+Returning False - doing no switch mode
+
+  dev eval  epoch 1 step 1641  devNDCG 0.54084
+Adding validation score 0.54084196
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 2, last improved epoch 2, total epochs 2, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5408, current_best=0.5408
+Returning False - doing no switch mode
+
+  dev eval  epoch 1 step 2188  devNDCG 0.54205
+Adding validation score 0.54204697
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 3, last improved epoch 2, total epochs 3, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5408, current_best=0.5408
+Returning False - doing no switch mode
+
+epoch 1  train 0.3656  devNDCG 0.54205  params 23,894,784
+
+epoch 2:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 2 step 547  devNDCG 0.54281
+Adding validation score 0.54280873
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 4, last improved epoch 4, total epochs 4, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5428, current_best=0.5428
+Returning False - doing no switch mode
+
+  dev eval  epoch 2 step 1094  devNDCG 0.54249
+Adding validation score 0.54249177
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 5, last improved epoch 4, total epochs 5, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5428, current_best=0.5428
+Returning False - doing no switch mode
+
+  dev eval  epoch 2 step 1641  devNDCG 0.54554
+Adding validation score 0.54554172
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 6, last improved epoch 6, total epochs 6, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5455, current_best=0.5455
+Returning False - doing no switch mode
+
+  dev eval  epoch 2 step 2188  devNDCG 0.54846
+Adding validation score 0.54845749
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 7, last improved epoch 7, total epochs 7, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5485, current_best=0.5485
+Returning False - doing no switch mode
+
+epoch 2  train 0.2819  devNDCG 0.54846  params 23,894,784
+
+epoch 3:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 3 step 547  devNDCG 0.54986
+Adding validation score 0.54985687
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 8, last improved epoch 8, total epochs 8, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 3 step 1094  devNDCG 0.55002
+Adding validation score 0.55001984
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 9, last improved epoch 8, total epochs 9, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 3 step 1641  devNDCG 0.54766
+Adding validation score 0.54765783
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 10, last improved epoch 8, total epochs 10, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 3 step 2188  devNDCG 0.54285
+Adding validation score 0.54285187
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 11, last improved epoch 8, total epochs 11, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+epoch 3  train 0.2486  devNDCG 0.54285  params 23,894,784
+
+epoch 4:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 4 step 547  devNDCG 0.54681
+Adding validation score 0.54680536
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 12, last improved epoch 8, total epochs 12, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 4 step 1094  devNDCG 0.53579
+Adding validation score 0.53579375
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 13, last improved epoch 8, total epochs 13, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 4 step 1641  devNDCG 0.53906
+Adding validation score 0.53906295
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 14, last improved epoch 8, total epochs 14, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 4 step 2188  devNDCG 0.53454
+Adding validation score 0.53453819
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 15, last improved epoch 8, total epochs 15, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+epoch 4  train 0.2206  devNDCG 0.53454  params 23,894,784
+
+epoch 5:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 5 step 547  devNDCG 0.53193
+Adding validation score 0.53193001
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 16, last improved epoch 8, total epochs 16, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 5 step 1094  devNDCG 0.52912
+Adding validation score 0.52912345
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 17, last improved epoch 8, total epochs 17, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 5 step 1641  devNDCG 0.52834
+Adding validation score 0.52833713
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 18, last improved epoch 8, total epochs 18, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+  dev eval  epoch 5 step 2188  devNDCG 0.53112
+Adding validation score 0.53111872
+
+Checking PAI switch with mode n, switch mode DOING_NO_SWITCH, epoch 19, last improved epoch 8, total epochs 19, n: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5499, current_best=0.5499
+Returning False - doing no switch mode
+
+epoch 5  train 0.1987  devNDCG 0.53112  params 23,894,784
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+/tmp/ipykernel_71313/437913634.py:7: DeprecationWarning: MTEB is deprecated and will be removed in future versions. Please use the `mteb.evaluate` function instead.
+  mteb.MTEB(tasks=mteb.get_tasks(tasks=[CFG["mteb_task"]])).run(
+/home/ubuntu/venv-pai/lib/python3.12/site-packages/mteb/models/model_meta.py:953: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  embedding_dimensions = model.get_sentence_embedding_dimension()
+/home/ubuntu/venv-pai/lib/python3.12/site-packages/mteb/models/model_meta.py:913: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  embed_dim=model.get_sentence_embedding_dimension(),
+
+[38;5;235m───────────────────────────────────────────────── [0m[1mSelected tasks [0m[38;5;235m ─────────────────────────────────────────────────[0m
+
+[1mRetrieval[0m
+
+    - FEVER, [3;38;5;241mt2t[0m
+
+
+
+
+test nDCG@10 of PAI's best model (epoch 2.25): 0.54128
+save_name                    fever_noswitch_seed42_lr1e-6_bs64_t4_stepfeed
+ndcg_at_10                   0.54128
+base_model                   sentence-transformers/all-MiniLM-L6-v2
+dataset                      mteb/fever
+train_pairs                  140085
+dev_pairs                    6666
+seed                         42
+lr                           1e-06
+final_lr                     1e-06
+train_batch_size             64
+mteb_encode_batch_size       256
+hard_cap                     5
+sched_epochs                 50
+epochs_run                   5
+warmup_ratio                 0.1
+optimizer                    AdamW
+loss                         MultipleNegativesRankingLoss
+dtype                        torch.float32
+perforate_ids                ['.0.model.encoder.layer.5.intermediate.dense', '.0.model.encoder.layer.5.output.dense']
+n_tracked_linears            35
+init_params                  22713216
+final_params                 23894784
+gpu                          Tesla T4
+tf32                         False
+torch                        2.14.0+cu130
+--- PAI config ---
+switch_mode                                3
+maximizing_score                           True
+testing_dendrite_capacity                  False
+improvement_threshold                      0.0025
+improvement_threshold_raw                  1e-05
+n_epochs_to_switch                         2
+history_lookback                           1
+initial_history_after_switches             0
+max_dendrite_tries                         2
+max_dendrites                              100
+candidate_weight_initialization_multiplier 0.01
+pai_forward_function                       <built-in method sigmoid of type object at 0x7873618a5640>
+output_dimensions                          [-1, -1, 0]
+d_type                                     torch.float32
+
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+dev pairs: 6666 unique queries: 6512 max repeat: [('There are no musical or creative works in existence that have been created by Phillip Glass.', 6)]
+batch 0: 8 pairs, 8 unique
+batch 1: 8 pairs, 8 unique
+batch 2: 8 pairs, 8 unique
+batch 3: 8 pairs, 8 unique
+
+Ending Cell 13-----------------------------------------
+PAPERMILL_EXIT=0

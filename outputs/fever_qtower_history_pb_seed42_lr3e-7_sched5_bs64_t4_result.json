@@ -1,0 +1,245 @@
+{
+  "save_name": "fever_qtower_history_pb_seed42_lr3e-7_sched5_bs64_t4",
+  "ndcg_at_10": 0.5319336494970031,
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dataset": "mteb/fever",
+  "train_pairs": 140085,
+  "dev_pairs": 6666,
+  "seed": 42,
+  "lr": 3e-07,
+  "final_lr": 0.0,
+  "train_batch_size": 64,
+  "hard_cap": 50,
+  "sched_epochs": 5,
+  "epochs_run": 22,
+  "warmup_ratio": 0.1,
+  "optimizer": "AdamW",
+  "loss": "MultipleNegativesRankingLoss",
+  "dtype": "torch.float32",
+  "perforate_ids": [
+    ".0.model.encoder.layer.5.intermediate.dense",
+    ".0.model.encoder.layer.5.output.dense"
+  ],
+  "n_tracked_linears": 35,
+  "pai_config": {
+    "switch_mode": "1",
+    "maximizing_score": "True",
+    "testing_dendrite_capacity": "False",
+    "improvement_threshold": "0.0025",
+    "improvement_threshold_raw": "1e-05",
+    "n_epochs_to_switch": "2",
+    "history_lookback": "1",
+    "initial_history_after_switches": "0",
+    "max_dendrite_tries": "2",
+    "max_dendrites": "100",
+    "candidate_weight_initialization_multiplier": "0.01",
+    "pai_forward_function": "<built-in method sigmoid of type object at 0x737e89ca5640>",
+    "output_dimensions": "[-1, -1, 0]",
+    "d_type": "torch.float32"
+  },
+  "init_params": 22713216,
+  "final_params": 23894784,
+  "gpu": "Tesla T4",
+  "tf32": false,
+  "torch": "2.14.0+cu130",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.37357253685484637,
+      "lr": 2.666666666666666e-07,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5324814220580671,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.34703573331890636,
+      "lr": 2e-07,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.35128068257552286,
+      "lr": 1.333333333333333e-07,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3517464176841911,
+      "lr": 6.666666666666665e-08,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.35048264969256065,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.34947582455505183,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3519370005733352,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.35035628509763933,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.351861427345703,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3509400198321238,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.3501050295154998,
+      "lr": 0.0,
+      "params": 25078272,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 1,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.3497629983612835,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.35011549514992474,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.35170359809421536,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.34991913620157805,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.3512760463393748,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.3527831652557556,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.3512842500790055,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.34952212152645074,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.3505028663254198,
+      "lr": 0.0,
+      "params": 26257920,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.3497284559100539,
+      "lr": 0.0,
+      "params": 25078272,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 1,
+      "dendrite_try": 1
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.348802395205829,
+      "lr": 0.0,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5311919046806635,
+      "dendrites": 0,
+      "dendrite_try": 0
+    }
+  ]
+}

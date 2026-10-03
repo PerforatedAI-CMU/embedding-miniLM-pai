@@ -51,9 +51,10 @@ Practically, that means:
 
 ## Landmines — these cost real days to find. Do not re-introduce them.
 
-**1. LR scheduler rebuild after a PAI restructure.**
-When PAI restructures the model, the optimizer is rebuilt and the scheduler must be rebuilt with it. Rebuild it over the **full original step budget, then fast-forward to the current step.** Passing only the *remaining* steps makes the new scheduler restart from step 0: lr logs as 0.0 on every restructure epoch and re-enters warmup (~1.2e-6) afterward, against ~4.5e-6 in the control. This starved every dendrite right after insertion and produced a false "dendrites don't help" conclusion.
-**Verification:** print lr each epoch. At epoch 9 it must read `4.556e-06`, matching the control exactly. If it doesn't, stop and investigate before trusting any result from that run.
+**1. LR after a PAI restructure.**
+When PAI restructures the model, the optimizer and scheduler must be rebuilt, and lr must come back to a value the new dendrites can learn at. Two runs were lost to this: (a) NFCorpus — the linear scheduler was rebuilt over only the *remaining* steps, so it restarted from step 0, lr logged 0.0 on every restructure epoch and re-entered warmup; (b) FEVER query-tower — the linear schedule had already decayed to 0 when dendrites were added, so every dendrite cycle trained at lr 0. Both gave a false "dendrites don't help".
+On this branch the optimizer and scheduler are therefore **created by PAI**: `GPA.pai_tracker.setup_optimizer` with `ReduceLROnPlateau` (`make_optimizer` in the notebook). PAI steps the scheduler inside `add_validation_score`; **never call `scheduler.step()` in the training loop**, and after every restructure call `make_optimizer` again — nothing else. There is no warmup and no fixed step budget.
+**Verification:** lr is logged at every feed (`lr_after` in `outputs/{RUN_NAME}.json`). Right after a restructure it must read `CFG["lr"]` (or `CFG["lr"]` times a power of `lr_factor` while PAI tries lower starting rates). If it reads 0 or a warmup-sized value, stop and investigate before trusting any result from that run.
 
 **2. NFCorpus dev split is one-to-many.**
 11,385 qrel pairs over only 323 unique queries (one has 919). Expanding each qrel into an MNRL pair and evaluating with `shuffle=False` puts ~8 pairs of the *same* query in every batch, so dev MNRL loss measures all-false-negatives and **rises as retrieval improves** — it is not a usable validation signal. Dev must be **deduped by query** (keep the highest-score positive). Train is left as-is; `shuffle=True` disperses same-query pairs.

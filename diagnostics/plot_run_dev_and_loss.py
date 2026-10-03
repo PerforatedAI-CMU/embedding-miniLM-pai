@@ -66,14 +66,18 @@ if best:
     ax_dev.plot(bx, best["dev_ndcg_at_10"], linestyle="none", marker="o", markersize=12,
                 markerfacecolor="none", markeredgecolor=TEXT, markeredgewidth=1.5, label=f"PAI best model (epoch {bx:g})")
 
-# warmup span (linear warmup over warmup_ratio of sched_epochs) and the highest dev point, on every panel
-warmup_end = record["cfg"]["warmup_ratio"] * record["cfg"]["sched_epochs"]
+# warmup span (linear warmup over warmup_ratio of sched_epochs) and the highest dev point, on every panel.
+# Runs whose lr is managed by PAI (ReduceLROnPlateau) have no warmup and no warmup_ratio in their CFG: warmup_end = 0.
+warmup_end = record["cfg"].get("warmup_ratio", 0) * record["cfg"].get("sched_epochs", 0)
 peak = max([p for p in points if p[3] == 0], key=lambda p: p[1])   # peak before any dendrite (cycle 0)
 for ax in (ax_dev, ax_loss, ax_lr):
-    ax.axvspan(0, warmup_end, color=GRID, alpha=0.5, zorder=0)
+    if warmup_end > 0:
+        ax.axvspan(0, warmup_end, color=GRID, alpha=0.5, zorder=0)
     ax.axvline(peak[0], color=TEXT, linewidth=0.8, linestyle=":")
-ax_dev.plot([], [], color=TEXT, linewidth=0.8, linestyle=":", label=f"no-dendrite dev peak: {peak[1]:.4f} at epoch {peak[0]:.2f} (lr {peak[4]:.1e}, still warming up)")
-ax_dev.fill_between([], [], color=GRID, alpha=0.5, label=f"lr warmup (epochs 0-{warmup_end:g})")
+peak_note = ", still warming up" if peak[0] < warmup_end else ""
+ax_dev.plot([], [], color=TEXT, linewidth=0.8, linestyle=":", label=f"no-dendrite dev peak: {peak[1]:.4f} at epoch {peak[0]:.2f} (lr {peak[4]:.1e}{peak_note})")
+if warmup_end > 0:
+    ax_dev.fill_between([], [], color=GRID, alpha=0.5, label=f"lr warmup (epochs 0-{warmup_end:g})")
 
 every = record["cfg"]["dev_eval_every_steps"]
 ax_dev.set_ylabel("dev nDCG@10", color=TEXT)

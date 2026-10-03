@@ -1,0 +1,13 @@
+Epochs,Best ever for all nodes Layer .0.model.encoder.layer.5.intermediate.dense,Best current for all nodes Layer .0.model.encoder.layer.5.intermediate.dense,Best ever for all nodes Layer .0.model.encoder.layer.5.output.dense,Best current for all nodes Layer .0.model.encoder.layer.5.output.dense
+0,0.0,,,
+1,0.01374592911452055,,,
+2,0.018128352239727974,,,
+3,0.0,,,
+4,0.015567978844046593,,,
+5,0.017201988026499748,,,
+0,,,0.0,
+1,,,0.015686944127082825,
+2,,,0.016620686277747154,
+3,,,0.0,
+4,,,0.01523502729833126,
+5,,,0.015309286303818226,

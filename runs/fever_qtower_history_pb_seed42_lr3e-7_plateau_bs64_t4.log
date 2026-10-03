@@ -1,0 +1,802 @@
+Input Notebook:  embedding_model_PAI_finetuning_dendrite_ipynb.ipynb
+Output Notebook: runs/fever_qtower_history_pb_seed42_lr3e-7_plateau_bs64_t4.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Building dendrites with Perforated Backpropagation
+
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+0.model.encoder.layer.5.attention.self.query
+0.model.encoder.layer.5.attention.self.key
+0.model.encoder.layer.5.attention.self.value
+0.model.encoder.layer.5.attention.output.dense
+0.model.encoder.layer.5.intermediate.dense
+0.model.encoder.layer.5.output.dense
+
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+kept 13,558 of 5,416,568 passages
+
+140085 6666
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+`SentenceTransformer._target_device` has been deprecated. Please use `SentenceTransformer.device` instead.
+
+
+
+Your Perforated AI license or token will expire in 2 days, please request a new one.
+
+
+
+------------------------------------------------------------------
+The following params are not wrapped.
+------------------------------------------------------------------
+.0.model.embeddings.word_embeddings.main_module.weight
+.0.model.embeddings.position_embeddings.main_module.weight
+.0.model.embeddings.token_type_embeddings.main_module.weight
+.0.model.embeddings.LayerNorm.main_module.weight
+.0.model.embeddings.LayerNorm.main_module.bias
+.0.model.encoder.layer.0.attention.self.query.main_module.weight
+.0.model.encoder.layer.0.attention.self.query.main_module.bias
+.0.model.encoder.layer.0.attention.self.key.main_module.weight
+.0.model.encoder.layer.0.attention.self.key.main_module.bias
+.0.model.encoder.layer.0.attention.self.value.main_module.weight
+.0.model.encoder.layer.0.attention.self.value.main_module.bias
+.0.model.encoder.layer.0.attention.output.dense.main_module.weight
+.0.model.encoder.layer.0.attention.output.dense.main_module.bias
+.0.model.encoder.layer.0.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.0.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.0.intermediate.dense.main_module.weight
+.0.model.encoder.layer.0.intermediate.dense.main_module.bias
+.0.model.encoder.layer.0.output.dense.main_module.weight
+.0.model.encoder.layer.0.output.dense.main_module.bias
+.0.model.encoder.layer.0.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.0.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.1.attention.self.query.main_module.weight
+.0.model.encoder.layer.1.attention.self.query.main_module.bias
+.0.model.encoder.layer.1.attention.self.key.main_module.weight
+.0.model.encoder.layer.1.attention.self.key.main_module.bias
+.0.model.encoder.layer.1.attention.self.value.main_module.weight
+.0.model.encoder.layer.1.attention.self.value.main_module.bias
+.0.model.encoder.layer.1.attention.output.dense.main_module.weight
+.0.model.encoder.layer.1.attention.output.dense.main_module.bias
+.0.model.encoder.layer.1.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.1.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.1.intermediate.dense.main_module.weight
+.0.model.encoder.layer.1.intermediate.dense.main_module.bias
+.0.model.encoder.layer.1.output.dense.main_module.weight
+.0.model.encoder.layer.1.output.dense.main_module.bias
+.0.model.encoder.layer.1.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.1.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.2.attention.self.query.main_module.weight
+.0.model.encoder.layer.2.attention.self.query.main_module.bias
+.0.model.encoder.layer.2.attention.self.key.main_module.weight
+.0.model.encoder.layer.2.attention.self.key.main_module.bias
+.0.model.encoder.layer.2.attention.self.value.main_module.weight
+.0.model.encoder.layer.2.attention.self.value.main_module.bias
+.0.model.encoder.layer.2.attention.output.dense.main_module.weight
+.0.model.encoder.layer.2.attention.output.dense.main_module.bias
+.0.model.encoder.layer.2.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.2.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.2.intermediate.dense.main_module.weight
+.0.model.encoder.layer.2.intermediate.dense.main_module.bias
+.0.model.encoder.layer.2.output.dense.main_module.weight
+.0.model.encoder.layer.2.output.dense.main_module.bias
+.0.model.encoder.layer.2.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.2.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.3.attention.self.query.main_module.weight
+.0.model.encoder.layer.3.attention.self.query.main_module.bias
+.0.model.encoder.layer.3.attention.self.key.main_module.weight
+.0.model.encoder.layer.3.attention.self.key.main_module.bias
+.0.model.encoder.layer.3.attention.self.value.main_module.weight
+.0.model.encoder.layer.3.attention.self.value.main_module.bias
+.0.model.encoder.layer.3.attention.output.dense.main_module.weight
+.0.model.encoder.layer.3.attention.output.dense.main_module.bias
+.0.model.encoder.layer.3.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.3.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.3.intermediate.dense.main_module.weight
+.0.model.encoder.layer.3.intermediate.dense.main_module.bias
+.0.model.encoder.layer.3.output.dense.main_module.weight
+.0.model.encoder.layer.3.output.dense.main_module.bias
+.0.model.encoder.layer.3.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.3.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.4.attention.self.query.main_module.weight
+.0.model.encoder.layer.4.attention.self.query.main_module.bias
+.0.model.encoder.layer.4.attention.self.key.main_module.weight
+.0.model.encoder.layer.4.attention.self.key.main_module.bias
+.0.model.encoder.layer.4.attention.self.value.main_module.weight
+.0.model.encoder.layer.4.attention.self.value.main_module.bias
+.0.model.encoder.layer.4.attention.output.dense.main_module.weight
+.0.model.encoder.layer.4.attention.output.dense.main_module.bias
+.0.model.encoder.layer.4.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.4.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.4.intermediate.dense.main_module.weight
+.0.model.encoder.layer.4.intermediate.dense.main_module.bias
+.0.model.encoder.layer.4.output.dense.main_module.weight
+.0.model.encoder.layer.4.output.dense.main_module.bias
+.0.model.encoder.layer.4.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.4.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.5.attention.self.query.main_module.weight
+.0.model.encoder.layer.5.attention.self.query.main_module.bias
+.0.model.encoder.layer.5.attention.self.key.main_module.weight
+.0.model.encoder.layer.5.attention.self.key.main_module.bias
+.0.model.encoder.layer.5.attention.self.value.main_module.weight
+.0.model.encoder.layer.5.attention.self.value.main_module.bias
+.0.model.encoder.layer.5.attention.output.dense.main_module.weight
+.0.model.encoder.layer.5.attention.output.dense.main_module.bias
+.0.model.encoder.layer.5.attention.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.5.attention.output.LayerNorm.main_module.bias
+.0.model.encoder.layer.5.output.LayerNorm.main_module.weight
+.0.model.encoder.layer.5.output.LayerNorm.main_module.bias
+.0.model.pooler.dense.main_module.weight
+.0.model.pooler.dense.main_module.bias
+
+------------------------------------------------------------------
+The following params are not tracked or wrapped.
+------------------------------------------------------------------
+
+------------------------------------------------------------------
+Modules that are not wrapped will not have Dendrites to optimize them
+Modules modules that are not tracked can cause errors and is NOT recommended
+Any modules in the second list should be added to module_names_to_track
+Set GPA.pc.set_unwrapped_modules_confirmed(True) to skip this next time
+Inspect your network and see what the module types of these values are to add them to PGB.module_names_to_perforate
+Running Dendrite Experiment
+[PAI Config] Saved 102 variables → /home/ubuntu/Practicum-PAI/fever_qtower_history_pb_seed42_lr3e-7_plateau_bs64_t4/fever_qtower_history_pb_seed42_lr3e-7_plateau_bs64_t4_config.json
+
+/tmp/ipykernel_94189/2144791143.py:29: DeprecationWarning: __array__ implementation doesn't accept a copy keyword, so passing copy=False failed. __array__ must implement 'dtype' and 'copy' keyword arguments. To learn more, see the migration guide https://numpy.org/devdocs/numpy_2_0_migration_guide.html#adapting-to-changes-in-the-copy-keyword
+  model = UPA.perforate_model(model, save_name=SAVE_NAME,
+
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+improvement_threshold 0.0025
+improvement_threshold_raw 1e-05
+history_lookback 1
+initial_history_after_switches 0
+max_dendrite_tries 2
+max_dendrites 100
+candidate_weight_initialization_multiplier 0.01
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+steps per epoch: 2188
+
+/tmp/ipykernel_94189/24636757.py:3: DeprecationWarning: Importing from 'sentence_transformers.losses' is deprecated and will be removed in a future version. Please use 'sentence_transformers.sentence_transformer.losses' instead.
+  from sentence_transformers import losses
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+/tmp/ipykernel_94189/647026899.py:14: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  EMB_DIM = passage_model.get_sentence_embedding_dimension()   # 384
+
+training passages encoded once: (12549, 384)
+
+/tmp/ipykernel_94189/647026899.py:76: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  C = torch.from_numpy(np.ascontiguousarray(corpus_emb[start:start + SCORE_CHUNK])).to(Q.device)
+
+zero-shot full-corpus test nDCG@10 with this evaluation: 0.51934  (published: 0.5193)
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+dev corpus: 200,000 passages from dev_corpus/fever_n200000_hard20_seed42.json
+
+zero-shot dev nDCG@10 with cached passage embeddings: 0.52030  (recorded: 0.52030)
+
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Hashing dataset values (num_proc=3):   0%|          | 0/140085 [00:00<?, ? examples/s]
+epoch 1:   0%|          | 0/2188 [00:00<?, ?it/s]
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+  dev eval  epoch 1 step 547  devNDCG 0.52939
+Adding validation score 0.52938687
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 0, last improved epoch 0, total epochs 0, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.0000, current_best=0.0000
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 1 step 1094  devNDCG 0.53061
+Adding validation score 0.53060722
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 1, last improved epoch 1, total epochs 1, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5306, current_best=0.5306
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 1 step 1641  devNDCG 0.53139
+Adding validation score 0.53139215
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 2, last improved epoch 1, total epochs 2, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5306, current_best=0.5306
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 1 step 2188  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 3, last improved epoch 3, total epochs 3, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.5326
+Returning False - no triggers to switch have been hit
+
+epoch 1  train 0.3570  devNDCG 0.53258  params 23,894,784
+
+epoch 2:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 2 step 547  devNDCG 0.53316
+Adding validation score 0.53316233
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 4, last improved epoch 3, total epochs 4, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.5326
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 2 step 1094  devNDCG 0.53117
+Adding validation score 0.53116536
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 5, last improved epoch 3, total epochs 5, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.5326
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 2 step 1641  devNDCG 0.53213
+Adding validation score 0.53212641
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 6, last improved epoch 3, total epochs 6, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.5326
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 2 step 2188  devNDCG 0.53243
+Adding validation score 0.53242575
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 7, last improved epoch 3, total epochs 7, n: 4, p: 2, num_cycles: 0
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.5326
+Returning True - History and last improved is hit
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Importing best Model for switch to PA...
+
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode p : tensor([1.], device='cuda:0')
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+
+  rebuilding at epoch 2.00 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+epoch 2  train 0.3266  devNDCG 0.53243  params 26,257,920
+
+epoch 3:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 3 step 547  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 4, last improved epoch 4, total epochs 8, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 3 step 1094  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 996
+With average raw start score:     0.000159
+With average raw score change:     0.000013
+and average percent score change: 8.91%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 5, last improved epoch 5, total epochs 9, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 996
+With average raw start score:     0.000159
+With average raw score change:     0.000013
+and average percent score change: 8.91%
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 3 step 1641  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 648
+With average raw start score:     0.000162
+With average raw score change:     0.000008
+and average percent score change: 5.76%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 6, last improved epoch 6, total epochs 10, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 648
+With average raw start score:     0.000162
+With average raw score change:     0.000008
+and average percent score change: 5.76%
+cap_at_n is True
+Returning True - History and last improved is hit
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Switching back to N...
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode n : tensor([2.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode n : tensor([2.], device='cuda:0')
+Resetting committed to initial rate to False
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+
+  rebuilding at epoch 2.75 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+
+
+
+Your Perforated AI license or token will expire in 2 days, please request a new one.
+
+
+
+  dev eval  epoch 3 step 2188  devNDCG 0.53235
+Adding validation score 0.53235332
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 7, last improved epoch 7, total epochs 11, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=False, global_best=0.5326, current_best=0.5324
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+epoch 3  train 0.3354  devNDCG 0.53235  params 25,078,272
+
+epoch 4:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 4 step 547  devNDCG 0.53246
+Adding validation score 0.53245642
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 8, last improved epoch 7, total epochs 12, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=False, global_best=0.5326, current_best=0.5324
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 4 step 1094  devNDCG 0.53232
+Adding validation score 0.53231618
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 9, last improved epoch 7, total epochs 13, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=False, global_best=0.5326, current_best=0.5324
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 4 step 1641  devNDCG 0.53225
+Adding validation score 0.53225374
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 10, last improved epoch 7, total epochs 14, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=False, global_best=0.5326, current_best=0.5324
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 4 step 2188  devNDCG 0.53228
+Adding validation score 0.53228045
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 11, last improved epoch 7, total epochs 15, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=False, global_best=0.5326, current_best=0.5324
+Returning True - History and last improved is hit
+
+The newest added dendrites did not improve but current tries 1 is less than max tries 2 so loading last switch and trying new Dendrites.
+Importing best Model for switch to PA...
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode p : tensor([1.], device='cuda:0')
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+
+  rebuilding at epoch 4.00 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+epoch 4  train 0.3247  devNDCG 0.53228  params 26,257,920
+
+epoch 5:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 5 step 547  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 4, last improved epoch 4, total epochs 16, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 5 step 1094  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 1011
+With average raw start score:     0.000154
+With average raw score change:     0.000013
+and average percent score change: 9.72%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 5, last improved epoch 5, total epochs 17, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 1011
+With average raw start score:     0.000154
+With average raw score change:     0.000013
+and average percent score change: 9.72%
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 5 step 1641  devNDCG 0.53258
+Adding validation score 0.53258094
+
+Nodes that improved their correlation score this epoch: 657
+With average raw start score:     0.000157
+With average raw score change:     0.000009
+and average percent score change: 6.29%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 113 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 6, last improved epoch 6, total epochs 18, n: 4, p: 2, num_cycles: 1
+  Score tracking: current_n_set_global_best=True, global_best=0.5326, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 657
+With average raw start score:     0.000157
+With average raw score change:     0.000009
+and average percent score change: 6.29%
+cap_at_n is True
+Returning True - History and last improved is hit
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 113 weight tying relationships
+
+Switching back to N...
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode n : tensor([2.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode n : tensor([2.], device='cuda:0')
+Resetting committed to initial rate to False
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+
+  rebuilding at epoch 4.75 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+
+  dev eval  epoch 5 step 2188  devNDCG 0.53461
+Adding validation score 0.53460615
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 7, last improved epoch 7, total epochs 19, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.5346
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+epoch 5  train 0.3345  devNDCG 0.53461  params 25,078,272
+
+epoch 6:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 6 step 547  devNDCG 0.53383
+Adding validation score 0.53383436
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 8, last improved epoch 7, total epochs 20, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.5346
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 6 step 1094  devNDCG 0.53282
+Adding validation score 0.53282158
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 9, last improved epoch 7, total epochs 21, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.5346
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 6 step 1641  devNDCG 0.53246
+Adding validation score 0.53246111
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 10, last improved epoch 7, total epochs 22, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.5346
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 6 step 2188  devNDCG 0.53268
+Adding validation score 0.53267760
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 11, last improved epoch 7, total epochs 23, n: 4, p: 2, num_cycles: 2
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.5346
+Returning True - History and last improved is hit
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 119 weight tying relationships
+Importing best Model for switch to PA...
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode n : tensor([2.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode n : tensor([2.], device='cuda:0')
+
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode p : tensor([3.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode p : tensor([3.], device='cuda:0')
+
+
+Your Perforated AI license or token will expire in 2 days, please request a new one.
+
+
+
+
+Your Perforated AI license or token will expire in 2 days, please request a new one.
+
+
+
+Dendrites successfully integrated! Total integrated: 1
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 119 weight tying relationships
+
+  rebuilding at epoch 6.00 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+epoch 6  train 0.3225  devNDCG 0.53268  params 27,443,328
+
+epoch 7:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 7 step 547  devNDCG 0.53461
+Adding validation score 0.53460615
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 8, last improved epoch 8, total epochs 24, n: 4, p: 2, num_cycles: 3
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 1920
+No candidates with established scores (all below threshold) to compute statistics.
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 7 step 1094  devNDCG 0.53461
+Adding validation score 0.53460615
+
+Nodes that improved their correlation score this epoch: 964
+With average raw start score:     0.000157
+With average raw score change:     0.000012
+and average percent score change: 8.90%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 9, last improved epoch 9, total epochs 25, n: 4, p: 2, num_cycles: 3
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 964
+With average raw start score:     0.000157
+With average raw score change:     0.000012
+and average percent score change: 8.90%
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 7 step 1641  devNDCG 0.53461
+Adding validation score 0.53460615
+
+Nodes that improved their correlation score this epoch: 646
+With average raw start score:     0.000158
+With average raw score change:     0.000008
+and average percent score change: 5.90%
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Checking PAI switch with mode p, switch mode DOING_HISTORY, epoch 10, last improved epoch 10, total epochs 26, n: 4, p: 2, num_cycles: 3
+  Score tracking: current_n_set_global_best=True, global_best=0.5346, current_best=0.0000
+
+Nodes that improved their correlation score this epoch: 646
+With average raw start score:     0.000158
+With average raw score change:     0.000008
+and average percent score change: 5.90%
+cap_at_n is True
+Returning True - History and last improved is hit
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 119 weight tying relationships
+Switching back to N...
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode n : tensor([4.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode n : tensor([4.], device='cuda:0')
+Resetting committed to initial rate to False
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 125 weight tying relationships
+
+  rebuilding at epoch 6.75 (replaced=False, restructured=1)
+    lr after rebuild: 3.000e-07
+
+  dev eval  epoch 7 step 2188  devNDCG 0.53323
+Adding validation score 0.53323057
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 125 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 11, last improved epoch 11, total epochs 27, n: 4, p: 2, num_cycles: 4
+  Score tracking: current_n_set_global_best=False, global_best=0.5346, current_best=0.5332
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+epoch 7  train 0.3311  devNDCG 0.53323  params 26,267,520
+
+epoch 8:   0%|          | 0/2188 [00:00<?, ?it/s]
+  dev eval  epoch 8 step 547  devNDCG 0.53340
+Adding validation score 0.53339790
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 125 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 12, last improved epoch 11, total epochs 28, n: 4, p: 2, num_cycles: 4
+  Score tracking: current_n_set_global_best=False, global_best=0.5346, current_best=0.5332
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 8 step 1094  devNDCG 0.53369
+Adding validation score 0.53368809
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 125 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 13, last improved epoch 11, total epochs 29, n: 4, p: 2, num_cycles: 4
+  Score tracking: current_n_set_global_best=False, global_best=0.5346, current_best=0.5332
+Returning False - learning rate optimization in progress. Not committed yet. Comparing initial 0 to last max 0
+
+  dev eval  epoch 8 step 1641  devNDCG 0.53338
+Adding validation score 0.53338220
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 125 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 14, last improved epoch 11, total epochs 30, n: 4, p: 2, num_cycles: 4
+  Score tracking: current_n_set_global_best=False, global_best=0.5346, current_best=0.5332
+Returning False - no triggers to switch have been hit
+
+  dev eval  epoch 8 step 2188  devNDCG 0.53289
+Adding validation score 0.53289201
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+
+Saved model with 125 weight tying relationships
+Checking PAI switch with mode n, switch mode DOING_HISTORY, epoch 15, last improved epoch 11, total epochs 31, n: 4, p: 2, num_cycles: 4
+  Score tracking: current_n_set_global_best=False, global_best=0.5346, current_best=0.5332
+Returning True - History and last improved is hit
+
+The newest added dendrites did not improve system and 2 > 2 so returning training_complete.
+You should now exit your training loop and best_model will be your final model for inference
+
+Detected shared-memory tensors while saving _pai checkpoint; falling back to weight-tying-aware save.
+Saved model with 119 weight tying relationships
+  rebuilding at epoch 8.00 (replaced=False, restructured=True)
+    lr after rebuild: 3.000e-07
+
+PAI reports training complete
+epoch 8  train 0.3197  devNDCG 0.53289  params 25,078,272
+
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.intermediate.dense calling set mode n : tensor([2.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode p : tensor([1.], device='cuda:0')
+Module .0.model.encoder.layer.5.output.dense calling set mode n : tensor([2.], device='cuda:0')
+
+test nDCG@10 of PAI's best model (epoch 5.00): 0.53647   zero-shot with the same evaluation: 0.51934
+save_name                    fever_qtower_history_pb_seed42_lr3e-7_plateau_bs64_t4
+ndcg_at_10                   0.5364650336659121
+base_model                   sentence-transformers/all-MiniLM-L6-v2
+dataset                      mteb/fever
+train_pairs                  140085
+dev_pairs                    6666
+seed                         42
+lr                           3e-07
+final_lr                     3e-07
+train_batch_size             64
+hard_cap                     50
+lr_factor                    0.5
+epochs_run                   8
+lr_patience                  1
+optimizer                    AdamW
+loss                         MultipleNegativesRankingLoss
+dtype                        torch.float32
+perforate_ids                ['.0.model.encoder.layer.5.intermediate.dense', '.0.model.encoder.layer.5.output.dense']
+n_tracked_linears            35
+init_params                  22713216
+final_params                 25078272
+gpu                          Tesla T4
+tf32                         False
+torch                        2.14.0+cu130
+--- PAI config ---
+switch_mode                                1
+maximizing_score                           True
+testing_dendrite_capacity                  False
+improvement_threshold                      0.0025
+improvement_threshold_raw                  1e-05
+n_epochs_to_switch                         4
+history_lookback                           1
+initial_history_after_switches             0
+max_dendrite_tries                         2
+max_dendrites                              100
+candidate_weight_initialization_multiplier 0.01
+pai_forward_function                       <built-in method sigmoid of type object at 0x7497ce2a5640>
+output_dimensions                          [-1, -1, 0]
+d_type                                     torch.float32
+
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+dev pairs: 6666 unique queries: 6512 max repeat: [('There are no musical or creative works in existence that have been created by Phillip Glass.', 6)]
+batch 0: 8 pairs, 8 unique
+batch 1: 8 pairs, 8 unique
+batch 2: 8 pairs, 8 unique
+batch 3: 8 pairs, 8 unique
+
+Ending Cell 14-----------------------------------------
+PAPERMILL_EXIT 0

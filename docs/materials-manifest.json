@@ -1,0 +1,101 @@
+{
+  "prepared_date": "2026-10-12",
+  "repository": "hailey-huyuhang/Practicum-PAI",
+  "files": [
+    {
+      "path": "reports/2026-10-02-midsemester.pdf",
+      "source": "Google Drive: Perforated AI team midsemester presentation, 2026-10-02",
+      "kind": "document",
+      "original_sha256": "babbad58bc97bb03c67a73a2596fef2073fe24bc6fa0179872e13c3b1c371fb9",
+      "sha256": "babbad58bc97bb03c67a73a2596fef2073fe24bc6fa0179872e13c3b1c371fb9",
+      "original_git_blob": "3b65a0826ef69b590faec94e39890b507634620f",
+      "git_blob": "3b65a0826ef69b590faec94e39890b507634620f",
+      "size": 1138194,
+      "redactions": 0,
+      "notebook_outputs_retained": null,
+      "original_existing_paths": []
+    },
+    {
+      "path": "reports/2026-10-02-midsemester.txt",
+      "source": "Google Drive: Perforated AI team midsemester presentation, 2026-10-02",
+      "kind": "readable report",
+      "original_sha256": "e2f010a05d191e5690e2358af104ec688a3ddb3c95cac138286c9c034488402e",
+      "sha256": "e2f010a05d191e5690e2358af104ec688a3ddb3c95cac138286c9c034488402e",
+      "original_git_blob": "8a24cec9fdc006a66e99e36a22d7268c3ee6b5c6",
+      "git_blob": "8a24cec9fdc006a66e99e36a22d7268c3ee6b5c6",
+      "size": 4919,
+      "redactions": 0,
+      "notebook_outputs_retained": null,
+      "original_existing_paths": []
+    },
+    {
+      "path": "experiments/drive-records/embedding_model_baseline.ipynb",
+      "source": "Google Drive: shared Perforated AI experiment assets",
+      "kind": "experiment record",
+      "original_sha256": "222c3b458d3a17e8eb60ad45c3fe8372bf9845f278170a92c881882675e69163",
+      "sha256": "4df6478bbc65c6df8a217e38ceb6fbef97b961d4c261e44e1fd3e36dc3aff565",
+      "original_git_blob": "62bccd48cb9053696fd87e93c61650437565c20a",
+      "git_blob": "0135dff82068f0e628ae960697b8a5fb46ca7eaa",
+      "size": 151353,
+      "redactions": 0,
+      "notebook_outputs_retained": false,
+      "original_existing_paths": []
+    },
+    {
+      "path": "experiments/drive-records/embedding_model_PAI_finetuning_baseline2.ipynb.ipynb",
+      "source": "Google Drive: shared Perforated AI experiment assets",
+      "kind": "experiment record",
+      "original_sha256": "ff00469b7747f14eda4ebf1886e2ec7cdcbb71ced35b1a18ef31c93b79015caf",
+      "sha256": "53f1f6df18db8588203d89f5e2bdd67430a30154aea4ae5c6e32fadf51961b59",
+      "original_git_blob": "24a1493659d45baec763b4b04daf15059e54c262",
+      "git_blob": "5fe5df064d74ef6ec2c2f9f1b97d8395ccc8ed97",
+      "size": 45444,
+      "redactions": 0,
+      "notebook_outputs_retained": false,
+      "original_existing_paths": []
+    },
+    {
+      "path": "experiments/drive-records/nfcorpus_history_seed42_lr5e-6_bs64_earlystop_a100_result.json",
+      "source": "Google Drive: shared Perforated AI experiment assets",
+      "kind": "experiment record",
+      "original_sha256": "06c87ccdafc05dd9234f456e26fc5ddbafe861860ea52716faa5215272c9e821",
+      "sha256": "06c87ccdafc05dd9234f456e26fc5ddbafe861860ea52716faa5215272c9e821",
+      "original_git_blob": "6228d6663acfa478879dbfb4da998da6d5ee2afa",
+      "git_blob": "6228d6663acfa478879dbfb4da998da6d5ee2afa",
+      "size": 5787,
+      "redactions": 0,
+      "notebook_outputs_retained": null,
+      "original_existing_paths": []
+    },
+    {
+      "path": "experiments/drive-records/nfcorpus_ft_baseline_seed42_lr5e-6_bs64_result.json",
+      "source": "Google Drive: shared Perforated AI experiment assets",
+      "kind": "experiment record",
+      "original_sha256": "df4833bd015eca5c3c4cc343735844843dc2cc3960f03add1cd5d163523ea4bd",
+      "sha256": "df4833bd015eca5c3c4cc343735844843dc2cc3960f03add1cd5d163523ea4bd",
+      "original_git_blob": "ab59c3172b0ca7b8317c6b7a26046df38730d55f",
+      "git_blob": "ab59c3172b0ca7b8317c6b7a26046df38730d55f",
+      "size": 2886,
+      "redactions": 0,
+      "notebook_outputs_retained": null,
+      "original_existing_paths": []
+    },
+    {
+      "path": "STUDY_INDEX.md",
+      "source": "Prepared from the source records above",
+      "kind": "study index",
+      "original_sha256": "07e4f0bb19f22edfbf4e5c2a8e364a96aa7d9860787931a3c46f66cc1d804b10",
+      "sha256": "07e4f0bb19f22edfbf4e5c2a8e364a96aa7d9860787931a3c46f66cc1d804b10",
+      "original_git_blob": "d1cbe51bbed3c03ec98d6e6a571221d242894f0a",
+      "git_blob": "d1cbe51bbed3c03ec98d6e6a571221d242894f0a",
+      "size": 1712,
+      "redactions": 0,
+      "notebook_outputs_retained": null,
+      "original_existing_paths": []
+    }
+  ],
+  "already_present": [],
+  "notes": [
+    "Midsemester deck records completed team embedding, SAM and reranker work. SAM scores are single-seed, within-run comparisons with boxes derived from true masks; NFCorpus JSON records must not be conflated with other checkpoint/test claims. Private archive only; meeting emails, recordings, personal resumes and transcripts are not included."
+  ]
+}

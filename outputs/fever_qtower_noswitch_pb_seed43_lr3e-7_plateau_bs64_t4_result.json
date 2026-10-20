@@ -1,0 +1,101 @@
+{
+  "save_name": "fever_qtower_noswitch_pb_seed43_lr3e-7_plateau_bs64_t4",
+  "ndcg_at_10": 0.5353538071262083,
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dataset": "mteb/fever",
+  "train_pairs": 140085,
+  "dev_pairs": 6666,
+  "seed": 43,
+  "lr": 3e-07,
+  "final_lr": 1.875e-08,
+  "train_batch_size": 64,
+  "hard_cap": 6,
+  "lr_factor": 0.5,
+  "epochs_run": 6,
+  "lr_patience": 1,
+  "optimizer": "AdamW",
+  "loss": "MultipleNegativesRankingLoss",
+  "dtype": "torch.float32",
+  "perforate_ids": [
+    ".0.model.encoder.layer.5.intermediate.dense",
+    ".0.model.encoder.layer.5.output.dense"
+  ],
+  "n_tracked_linears": 35,
+  "pai_config": {
+    "switch_mode": "3",
+    "maximizing_score": "True",
+    "testing_dendrite_capacity": "False",
+    "improvement_threshold": "0.0025",
+    "improvement_threshold_raw": "1e-05",
+    "n_epochs_to_switch": "4",
+    "history_lookback": "1",
+    "initial_history_after_switches": "0",
+    "max_dendrite_tries": "2",
+    "max_dendrites": "100",
+    "candidate_weight_initialization_multiplier": "0.01",
+    "pai_forward_function": "<built-in method sigmoid of type object at 0x7c10082a5640>",
+    "output_dimensions": "[-1, -1, 0]",
+    "d_type": "torch.float32"
+  },
+  "init_params": 22713216,
+  "final_params": 23894784,
+  "gpu": "Tesla T4",
+  "tf32": false,
+  "torch": "2.14.0+cu130",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.35650240837969227,
+      "lr": 3e-07,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.533724966626099,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.3289215164854986,
+      "lr": 7.5e-08,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5322292348334572,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.32138506944037604,
+      "lr": 1.875e-08,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5321676263811427,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3190104888421798,
+      "lr": 1.875e-08,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5322184991784026,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.31771222132869353,
+      "lr": 1.875e-08,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5322660822890984,
+      "dendrites": 0,
+      "dendrite_try": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3190788744354597,
+      "lr": 1.875e-08,
+      "params": 23894784,
+      "dev_ndcg_at_10": 0.5325515052069187,
+      "dendrites": 0,
+      "dendrite_try": 0
+    }
+  ]
+}

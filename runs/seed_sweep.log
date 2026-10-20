@@ -1,0 +1,22 @@
+start fever_qtower_history_pb_seed43_lr3e-7_plateau_bs64_t4  (max_epochs=50)
+done  fever_qtower_history_pb_seed43_lr3e-7_plateau_bs64_t4
+start fever_qtower_noswitch_pb_seed43_lr3e-7_plateau_bs64_t4  (max_epochs=6)
+done  fever_qtower_noswitch_pb_seed43_lr3e-7_plateau_bs64_t4
+start fever_qtower_history_pb_seed44_lr3e-7_plateau_bs64_t4  (max_epochs=50)
+done  fever_qtower_history_pb_seed44_lr3e-7_plateau_bs64_t4
+start fever_qtower_noswitch_pb_seed44_lr3e-7_plateau_bs64_t4  (max_epochs=5)
+done  fever_qtower_noswitch_pb_seed44_lr3e-7_plateau_bs64_t4
+start fever_qtower_history_pb_seed45_lr3e-7_plateau_bs64_t4  (max_epochs=50)
+done  fever_qtower_history_pb_seed45_lr3e-7_plateau_bs64_t4
+start fever_qtower_noswitch_pb_seed45_lr3e-7_plateau_bs64_t4  (max_epochs=6)
+done  fever_qtower_noswitch_pb_seed45_lr3e-7_plateau_bs64_t4
+start fever_qtower_history_pb_seed46_lr3e-7_plateau_bs64_t4  (max_epochs=50)
+done  fever_qtower_history_pb_seed46_lr3e-7_plateau_bs64_t4
+start fever_qtower_noswitch_pb_seed46_lr3e-7_plateau_bs64_t4  (max_epochs=6)
+done  fever_qtower_noswitch_pb_seed46_lr3e-7_plateau_bs64_t4
+start fever_qtower_history_pb_seed47_lr3e-7_plateau_bs64_t4  (max_epochs=50)
+done  fever_qtower_history_pb_seed47_lr3e-7_plateau_bs64_t4
+start fever_qtower_noswitch_pb_seed47_lr3e-7_plateau_bs64_t4  (max_epochs=6)
+done  fever_qtower_noswitch_pb_seed47_lr3e-7_plateau_bs64_t4
+sweep finished
+SWEEP_EXIT 0

@@ -1,0 +1,56 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.35650240837969227,
+    "lr": 3e-07,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.533724966626099,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.3289215164854986,
+    "lr": 7.5e-08,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.5322292348334572,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.32138506944037604,
+    "lr": 1.875e-08,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.5321676263811427,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.3190104888421798,
+    "lr": 1.875e-08,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.5322184991784026,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.31771222132869353,
+    "lr": 1.875e-08,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.5322660822890984,
+    "dendrites": 0,
+    "dendrite_try": 0
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3190788744354597,
+    "lr": 1.875e-08,
+    "params": 23894784,
+    "dev_ndcg_at_10": 0.5325515052069187,
+    "dendrites": 0,
+    "dendrite_try": 0
+  }
+]

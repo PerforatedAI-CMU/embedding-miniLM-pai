@@ -1,0 +1,116 @@
+{
+  "per_seed": {
+    "42": {
+      "#3 dendrites on": {
+        "dev": 0.534606148813569,
+        "test": 0.5364650336659121,
+        "best_epoch": 5.0,
+        "dendrites": 1,
+        "epochs_run": 8
+      },
+      "#2 control": {
+        "dev": 0.5325809422651363,
+        "test": 0.535158681295306,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 8
+      }
+    },
+    "43": {
+      "#3 dendrites on": {
+        "dev": 0.533724966626099,
+        "test": 0.5353538071262083,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      },
+      "#2 control": {
+        "dev": 0.533724966626099,
+        "test": 0.5353538071262083,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      }
+    },
+    "44": {
+      "#3 dendrites on": {
+        "dev": 0.5318868568002347,
+        "test": 0.5329073047381265,
+        "best_epoch": 0.5,
+        "dendrites": 0,
+        "epochs_run": 5
+      },
+      "#2 control": {
+        "dev": 0.5334105171418129,
+        "test": 0.5356546415739982,
+        "best_epoch": 1.75,
+        "dendrites": 0,
+        "epochs_run": 5
+      }
+    },
+    "45": {
+      "#3 dendrites on": {
+        "dev": 0.5334058848416413,
+        "test": 0.5350293085588611,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      },
+      "#2 control": {
+        "dev": 0.5334058848416413,
+        "test": 0.5350293085588611,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      }
+    },
+    "46": {
+      "#3 dendrites on": {
+        "dev": 0.5341188235230943,
+        "test": 0.5360765055809597,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      },
+      "#2 control": {
+        "dev": 0.5341188235230943,
+        "test": 0.5360765055809597,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      }
+    },
+    "47": {
+      "#3 dendrites on": {
+        "dev": 0.5332923935348246,
+        "test": 0.5355095112475398,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      },
+      "#2 control": {
+        "dev": 0.5332923935348246,
+        "test": 0.5355095112475398,
+        "best_epoch": 1.0,
+        "dendrites": 0,
+        "epochs_run": 6
+      }
+    }
+  },
+  "summary": {
+    "#3 dendrites on": {
+      "n_seeds": 6,
+      "test_mean": 53.52235784862679,
+      "test_std": 0.12466176250621185,
+      "dev_mean": 0.5335058456899104,
+      "dev_std": 0.0009285582147797345
+    },
+    "#2 control": {
+      "n_seeds": 6,
+      "test_mean": 53.54637425638121,
+      "test_std": 0.03762703289725093,
+      "dev_mean": 0.5334222546554347,
+      "dev_std": 0.0005102781424520083
+    }
+  }
+}

@@ -1,0 +1,189 @@
+PAGE 1
+1
+CMU color palette - HIDDEN / DO NOT DELETE 
+Core color palette
+Secondary color palette
+Campus color palette
+
+PAGE 2
+Group members: Hailey Hu, Haoyu 
+Huang, Yihao Sun, Feiyang Wu
+Faculty advisor: Quinn Jacobson
+Sponsor: Perforated AI
+Date: 10/02/2026
+Perforated 
+Backpropagation
+
+PAGE 3
+● Perforated AI adds artiﬁcial dendrites (extra 
+trainable units) to neural networks, inspired 
+by biological neurons
+● This project tests new model families:
+○ SegmentAnything model: outlining organs 
+in CT scans
+○ Embedding model: search and RAG 
+retrieval
+○ Reranker: ranking search results
+Can Artiﬁcial Dendrites Improve AI Models?
+Does it work on the 
+models companies use 
+today
+x1
+x2
+x3
+Σ
+dendrite
+output
+* Diagrams created with Claude
+
+PAGE 4
+Better Model, Less Data 
+● Solution:
+Test embedding, SAM, and reranker models with and without PB.
+Track dendrite growth and compare model performance.
+● Delivery:
+Demonstrate that dendrites enable at least one model to maintain 
+comparable accuracy with fewer parameters or training samples.
+        Resulting benchmarks, reports, and proofs of concept
+
+PAGE 5
+Mid-semester progress by track
+Embedding
+Hailey Hu
+all-MiniLM-L6-v2 ﬁnetuned on FEVER, PAI rejected both dendrite 
+tries. Dev score rose above the no-dendrite best but fell back by 
+epoch end.
+SAM
+  
+Yihao Sun
+Decoder dendrite runs completed. Best validation Dice was 
+0.00714 higher on full AMOS22 and 0.00492 higher on the ﬁve 
+diﬃcult organs.
+Reranker
+Feiyang Wu 
+      & Haoyu Huang
+Classiﬁer-only PAI on Natural Questions retained one dendrite. 
+Validation stayed ﬂat while the original predictor was frozen.
+
+PAGE 6
+Embedding model track
+Query batch
+all-MiniLM-L6-v2
+(called twice per step)
+Query embeddings
+passage batch passage embeddings
+Cosine similarity
+(loss)
+all-MiniLM-L6-v2 is a small sentence-transformers embedding model, used 
+to retrieve relevant passages for a query in RAG pipelines.
+● fast and cheap to fine-tune
+● 242,249,202 hugging face downloads last month
+The same model encodes both the queries and the passages into embeddings.
+
+PAGE 7
+Embedding model track
+Bert Embeddings
+Encoder layers 0-4
+attention
+FFN
+Encoder layers 5 model[1] Pooling
+pooler
+model[2] Normalize
+ embedding
+Backward: the gradient passes through Normalize and Pooling into model[0]
+model[0]Transformer
+(BertModel)
+Trainable, gets a gradient
+Trainable, but no gradient (its output is unused)
+Fixed math, no parameters (the gradient passes through)
+22M parameters, 6 layers
+Dendrite
+
+PAGE 8
+SAM track: CT organ segmentation
+SAM-Med2D segments abdominal organs in CT slices. We test all AMOS22 
+organs and a subset of five difficult organs.
+CT slice
+Box prompt
+ViT-B image encoder
+Frozen backbone
+Trainable adapters
+Prompt encoder
+Frozen
+Mask decoder
+Trainable + 
+dendrites
+Organ mask
+Hard subset: adrenal glands, duodenum, pancreas, esophagus
+
+PAGE 9
+SAM track: early dendrite results
+Full AMOS22, 15 organs Peak: 0.88791 at epoch 48
+Best validation Dice: 0.88077 without dendrites to 0.88791 with dendrites  (+0.00714)
+Best without dendrites: 0.88077
+● No dendrites ● One set ● Two sets Dendrites added: epochs 34 and 54
+The first dendrite set reached the best full-run score; the second did not improve the peak.
+Single seed, within-run comparison. Gradient descent dendrites; validation boxes from true masks.
+
+PAGE 10
+SAM track: ﬁve diﬃcult organs
+Adrenal glands, duodenum, pancreas, esophagus
+Best validation Dice: 0.77849 to 0.78341 with two dendrite sets  (+0.00492)
+Best without dendrites: 0.77849
+● No dendrites ● One set ● Two sets Dendrites added: epochs 17 and 28
+Late-phase variation fell 72% within this run (SD 0.00382 to 0.00108).
+Single seed, within-run comparison. Gradient descent dendrites; validation boxes from true masks.
+
+PAGE 11
+Reranker Track
+Reranker
+MiniLM-L2 
+Cross-Encoder
+Document Set
+Query Set Set
+Top-k Document
+Retriever
+MiniLM-L2 Cross-Encoder is a compact, 15.6-million-parameter model with 
+two Transformer layers. Trained on the MS MARCO Passage Ranking task, it 
+is used to rerank retrieved results.
+Rerank 
+List
+
+PAGE 12
+Reranker Track
+Embeddings
+attention
+FFN
+Transformer L1
+pooler
+Reranker
+attention
+FFN
+Transformer L2
+Classifier Dendrite
+Dendrite
+Dendrite
+Try To Add 
+Dendrite in 
+different 
+Layer
+Classifier-only PAI on Natural Questions
+1 dendrite retained after natural completion
+Flat validation: original predictor frozen
+while PAI trains the candidate dendrite.
+Evaluation every ¼ data pass. PAI history axis
+includes checkpoint rollback, not full epochs.
+
+PAGE 13
+Next steps
+● Where we are now: 
+○ Set up✅
+: choose models and datasets
+○ baseline✅
+: reproduce published scores, and ﬁnetune 
+with dendrite oﬀ as the control
+○ Add dendrites➡
+: explore where and when to add them, 
+and how to train them, under identical settings
+○ Report: compare results, document what worked/didn’t 
+work/why.

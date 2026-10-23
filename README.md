@@ -7,6 +7,7 @@ CMU INI 14-798 practicum (Fall 2026) with Perforated AI.
 **Answer so far: no detectable gain.** In the final setup the dendrites-on arm scores 53.52 ± 0.12 and the control 53.55 ± 0.04 (FEVER test nDCG@10, 6 seeds). PAI kept a dendrite in only 1 of 6 runs. The FEVER track is paused (2026-10), and the work moves to the SAM / AMOS22 segmentation track (teammate Yihao).
 
 Full write-up with tables, figures and analysis: **[EXPERIMENTS.md](EXPERIMENTS.md)**.
+Midsemester report, final submissions and study material: **[STUDY_INDEX.md](STUDY_INDEX.md)**.
 
 ---
 

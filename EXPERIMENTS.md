@@ -8,7 +8,7 @@ We test whether dendrites added by the PerforatedAI library improve the fine-tun
 
 ## 1. Introduction
 
-Perforated Backpropagation (PB) [1] adds dendrite nodes to selected layers of a trained network and keeps them only if the validation score improves. Perforated AI reports gains from dendrites on several model families [CITATION NEEDED]. It has not been tested on dense retrieval with a small sentence encoder, where fine-tuning gains are a few nDCG points and the validation signal is noisy.
+Perforated Backpropagation (PB) [1] adds dendrite nodes to selected layers of a trained network and keeps them only if the validation score improves. Its authors report accuracy gains and model compression from dendrites on PyTorch networks in several domains [1], [11]. It has not been tested on dense retrieval with a small sentence encoder, where fine-tuning gains are a few nDCG points and the validation signal is noisy.
 
 The question for this track is narrow. Given a fixed fine-tuning recipe for all-MiniLM-L6-v2 [2] on FEVER [3], does enabling dendrites raise test nDCG@10 relative to an otherwise identical control? A positive answer was the prerequisite for the sponsor's longer-term goal, a data-efficiency claim of equal accuracy from less training data.
 
@@ -182,7 +182,7 @@ In the settings tested, dendrites added by the PerforatedAI library produce no d
 
 ## References
 
-[1] R. Brenner and L. Itti, "Perforated Backpropagation: A neuroscience inspired extension to artificial neural networks," arXiv preprint [CITATION NEEDED: arXiv ID and year].
+[1] R. Brenner and L. Itti, "Perforated Backpropagation: A neuroscience inspired extension to artificial neural networks," arXiv:2501.18018, 2025.
 
 [2] W. Wang, F. Wei, L. Dong, H. Bao, N. Yang, and M. Zhou, "MiniLM: Deep self-attention distillation for task-agnostic compression of pre-trained transformers," in *Proc. NeurIPS*, 2020.
 
@@ -202,9 +202,11 @@ In the settings tested, dendrites added by the PerforatedAI library produce no d
 
 [10] Y. Ji et al., "AMOS: A large-scale abdominal multi-organ benchmark for versatile medical image segmentation," in *Proc. NeurIPS Datasets and Benchmarks Track*, 2022.
 
+[11] R. Brenner et al., "Exploring the performance of Perforated Backpropagation through further experiments," arXiv:2506.00356, 2025.
+
 ## Appendix A. Run index
 
-All runs on one Tesla T4. Commit is the `git_commit` recorded in each run's `outputs/{RUN_NAME}.json`. PAI artifacts for each run are in `./{RUN_NAME}/`.
+All runs on one Tesla T4. Commit is the `git_commit` recorded in each run's `outputs/{RUN_NAME}.json`. PAI artifacts for each run are in `pai_runs/{RUN_NAME}/`.
 
 | Setting | Arm | Seed | `RUN_NAME` | Commit |
 |---|---|---|---|---|

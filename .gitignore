@@ -7,3 +7,6 @@ __pycache__/
 
 # Perforated AI license file (read from the working directory by perforatedbp); never commit
 license.yaml
+
+# Local assistant instructions, not part of the project
+CLAUDE.md

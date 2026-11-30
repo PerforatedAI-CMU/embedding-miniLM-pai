@@ -1,4 +1,4 @@
-# Practicum-PAI
+# Perforated Backpropagation for Text Retrieval Models
 
 Code for the bi-encoder retrieval track of the CMU INI 14-798 practicum
 (Fall 2026) with Perforated AI.
